@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Replacement"
+  short_description: "Замена человека в видео с переносом движений"
+  default_prompt: "Используй $character-replacement, чтобы заменить человека в приложенном видео моим персонажем, сохранив движение, камеру и звук."
